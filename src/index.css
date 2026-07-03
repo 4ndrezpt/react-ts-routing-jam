@@ -309,7 +309,7 @@ nav:has(#dropdown-toggle:checked) {
  .dropdown {
      background-color: var(--darken-main-color);
      display: block;
-     width: 150px;
+     width: 100px;
      position: relative;
      top: 10px;
      right: -23px;

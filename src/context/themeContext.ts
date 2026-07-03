@@ -3,7 +3,7 @@ import { createContext  } from "react";
 
 type ThemeContextProps = {
   dark: boolean;
-  setDark: ()=>void;
+  setDark: (value:boolean)=>void;
 }
 //const Theme = createContext<string>("light");
 

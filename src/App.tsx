@@ -11,9 +11,9 @@ import { NotFound } from "./pages/NotFound";
 
 export const App = () => {
   const localValue = window.matchMedia('(prefers-color-scheme: dark}').matches;
-  const initialValue = localStorage.getItem("data-theme") ? localStorage.getItem("data-theme") : localValue;
+  const initialValue = localStorage.getItem("data-theme") ? Boolean(localStorage.getItem("data-theme")) : localValue;
   const [isDark, setIsDark] = useState(initialValue);
-  const { dark, setDark } = useContext(ThemeContext);
+  //const { dark, setDark } = useContext(ThemeContext);
 
   useEffect(() => {
 
@@ -32,7 +32,7 @@ export const App = () => {
   >
         <Navbar
           title="Fetch-products"
-          subheading="Todo-app made with TS using custom Forms/hooks"
+          subheading="Options"
           isChecked={isDark}
           handleChange={()=>setIsDark(!isDark)}
         ></Navbar>
